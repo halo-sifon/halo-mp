@@ -1,0 +1,24 @@
+{
+  "name": "halo-mp",
+  "version": "1.0.0",
+  "description": "微信小程序公共组件和工具库",
+  "main": "index.js",
+  "miniprogram": "dist",
+  "files": [
+    "components",
+    "utils",
+    "behaviors"
+  ],
+  "keywords": [
+    "wechat",
+    "miniprogram",
+    "components",
+    "utils"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
